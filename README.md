@@ -1,104 +1,51 @@
-<div align="center">
+## Systems profile
 
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=iamirhyd"><img src="https://www.gitskins.com/api/section/hero?username=iamirhyd&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158845341%3Fu%3D6b73b753ec1090f8153ec223e8b7f9847c38431d%26v%3D4" alt="iamirhyd hero visual" /></a>
+</p>
 
-<img src="./assets/pixel-desk.gif" width="100%" alt="Animated pixel-art night desk">
+**Amir H.** · Frontend or full-stack engineer
 
-# `Amir H.`
-### Junior Front-End Developer · Building things one pixel at a time
+## Runtime notes
 
-[![Website](https://img.shields.io/badge/WEBSITE-visit-49b879?style=flat-square&logo=googlechrome&logoColor=white)](https://iamirhyd.github.io/Root/)
-[![GitHub](https://img.shields.io/badge/GITHUB-follow-f1e8d2?style=flat-square&logo=github&logoColor=111827)](https://github.com/Iamirhyd)
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = Shiraz
+PUBLIC_REPOS = 15
+COMMUNITY   = 2 followers</code></pre>
 
-</div>
+Junior Front-End Developer
 
----
+## Service toolkit
 
-<table>
-<tr>
-<td width="58%" valign="top">
+<p><code>iamirhyd@github:~$ toolbox --list</code></p>
 
-### `> ABOUT_ME`
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=iamirhyd&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158845341%3Fu%3D6b73b753ec1090f8153ec223e8b7f9847c38431d%26v%3D4" alt="iamirhyd stack visual" />
+</p>
 
-- 🐌 I specialize in turning designs into fully functional code.
-- 🪶  Based on Shiraz.
-- 📫 How to reach me [**iamirhyd13@gmail.com**](mailto:iamirhyd13@gmail.com)
-
-</td>
-<td width="42%" align="center" valign="middle">
-
-<img src="https://github-readme-stats.vercel.app/api?username=IamirHyd&show_icons=true&hide_border=true&bg_color=111827&title_color=49b879&text_color=e6edf3&icon_color=f1d76a&include_all_commits=true&count_private=true&cache_seconds=1800" width="100%" alt="GitHub stats">
-
-</td>
-</tr>
-</table>
-
-## `> SKILLS`
-
-<div align="center">
-
-![HTML](https://img.shields.io/badge/HTML-49b879?style=flat-square&logo=html5&logoColor=111827)
-![CSS](https://img.shields.io/badge/CSS-49b879?style=flat-square&logo=css3&logoColor=111827)
-![JavaScript](https://img.shields.io/badge/JavaScript-f1d76a?style=flat-square&logo=javascript&logoColor=111827)
-![React](https://img.shields.io/badge/React-49b879?style=flat-square&logo=react&logoColor=111827)
-![TypeScript](https://img.shields.io/badge/TypeScript-49b879?style=flat-square&logo=typescript&logoColor=111827)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-49b879?style=flat-square&logo=tailwindcss&logoColor=111827)
-![Next.js](https://img.shields.io/badge/Next.js-f1e8d2?style=flat-square&logo=nextdotjs&logoColor=111827)
-
-</div>
-
-## `> PROJECTS`
+## System signals
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="./assets/project-one.png" width="54" align="left" alt="Pixel project icon">
-
-**[Root](https://github.com/iamirhyd/Root)**
-
-
-
-<sub> `React` · `JavaScript` </sub>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./assets/project-two.png" width="54" align="left" alt="Pixel project icon">
-
-**[TodoList](https://github.com/iamirhyd/TodoList)**
-
-
-
-<sub> `React` · `API` </sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="./assets/project-three.png" width="54" align="left" alt="Pixel project icon">
-
-**[LightHouse](https://github.com/iamirhyd/LightHouseLearn)**
-
-
-
-<sub> `HTML` · `CSS` </sub>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./assets/project-four.png" width="54" align="left" alt="Pixel project icon">
-
-**[Restaurant-Menu](https://github.com/iamirhyd/Restaurant-Menu)**
-
-
-
-<sub> `JavaScript` · `Tools` </sub>
-
-</td>
-</tr>
+<tr><td align="center"><b>15</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>136</b><br/><sub>contributions</sub></td></tr>
 </table>
 
-<div align="center">
-<sub>Made with pixels, patience, and a little bit of caffeine · <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a></sub>
-</div>
+## Reliable work
+
+- [Root](https://github.com/iamirhyd/Root) — JavaScript · 0 stars
+- [Weather-App](https://github.com/iamirhyd/Weather-App) — JavaScript · 0 stars
+- [LightHouseLearn](https://github.com/iamirhyd/LightHouseLearn) — TypeScript · 0 stars
+- [Restaurant-Menu](https://github.com/iamirhyd/Restaurant-Menu) — JavaScript · 0 stars
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=iamirhyd&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158845341%3Fu%3D6b73b753ec1090f8153ec223e8b7f9847c38431d%26v%3D4" alt="iamirhyd heatmap visual" />
+</p>
+
+## Open a channel
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=iamirhyd&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158845341%3Fu%3D6b73b753ec1090f8153ec223e8b7f9847c38431d%26v%3D4" alt="iamirhyd social visual" />
+</p>
+
+<a href="https://github.com/iamirhyd">GitHub</a> · <a href="https://iamirhyd.github.io/Root">Website</a>
+
+<p align="center"><sub>Amir H. · Backend profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=iamirhyd">GitSkins</a></sub></p>
