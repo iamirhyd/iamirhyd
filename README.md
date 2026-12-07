@@ -1,13 +1,13 @@
 <div align="center">
 
-<!-- Replace YOUR_GITHUB_USERNAME and YOUR NAME throughout this file. -->
+
 <img src="./assets/pixel-desk.gif" width="100%" alt="Animated pixel-art night desk">
 
-# `YOUR NAME`
+# `Amir H.`
 ### Junior Front-End Developer · Building things one pixel at a time
 
-[![Website](https://img.shields.io/badge/WEBSITE-visit-49b879?style=flat-square&logo=googlechrome&logoColor=white)](https://YOUR_WEBSITE)
-[![GitHub](https://img.shields.io/badge/GITHUB-follow-f1e8d2?style=flat-square&logo=github&logoColor=111827)](https://github.com/YOUR_GITHUB_USERNAME)
+[![Website](https://img.shields.io/badge/WEBSITE-visit-49b879?style=flat-square&logo=googlechrome&logoColor=white)](https://iamirhyd.github.io/Root/)
+[![GitHub](https://img.shields.io/badge/GITHUB-follow-f1e8d2?style=flat-square&logo=github&logoColor=111827)](https://github.com/Iamirhyd)
 
 </div>
 
@@ -18,14 +18,15 @@
 <td width="58%" valign="top">
 
 ### `> ABOUT_ME`
-- 🪶 Frontend developer with experience in building web applications 🪶
+
 - 🐌 I specialize in turning designs into fully functional code.
+- 🪶  Based on Shiraz.
 - 📫 How to reach me [**iamirhyd13@gmail.com**](mailto:iamirhyd13@gmail.com)
 
 </td>
 <td width="42%" align="center" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=111827&title_color=49b879&text_color=e6edf3&icon_color=f1d76a&include_all_commits=true&count_private=true&cache_seconds=1800" width="100%" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api?username=IamirHyd&show_icons=true&hide_border=true&bg_color=111827&title_color=49b879&text_color=e6edf3&icon_color=f1d76a&include_all_commits=true&count_private=true&cache_seconds=1800" width="100%" alt="GitHub stats">
 
 </td>
 </tr>
@@ -53,9 +54,9 @@
 
 <img src="./assets/project-one.png" width="54" align="left" alt="Pixel project icon">
 
-**[Project One](https://github.com/YOUR_GITHUB_USERNAME/REPO_ONE)**
+**[Root](https://github.com/iamirhyd/Root)**
 
-A short description of what this project does.
+
 
 <sub> `React` · `JavaScript` </sub>
 
@@ -64,9 +65,9 @@ A short description of what this project does.
 
 <img src="./assets/project-two.png" width="54" align="left" alt="Pixel project icon">
 
-**[Project Two](https://github.com/YOUR_GITHUB_USERNAME/REPO_TWO)**
+**[TodoList](https://github.com/iamirhyd/TodoList)**
 
-A short description of what this project does.
+
 
 <sub> `React` · `API` </sub>
 
@@ -77,9 +78,9 @@ A short description of what this project does.
 
 <img src="./assets/project-three.png" width="54" align="left" alt="Pixel project icon">
 
-**[Project Three](https://github.com/YOUR_GITHUB_USERNAME/REPO_THREE)**
+**[LightHouse](https://github.com/iamirhyd/LightHouseLearn)**
 
-A short description of what this project does.
+
 
 <sub> `HTML` · `CSS` </sub>
 
@@ -88,30 +89,15 @@ A short description of what this project does.
 
 <img src="./assets/project-four.png" width="54" align="left" alt="Pixel project icon">
 
-**[Project Four](https://github.com/YOUR_GITHUB_USERNAME/REPO_FOUR)**
+**[Restaurant-Menu](https://github.com/iamirhyd/Restaurant-Menu)**
 
-A short description of what this project does.
+
 
 <sub> `JavaScript` · `Tools` </sub>
 
 </td>
 </tr>
 </table>
-
-## `> ACTIVITY`
-
-<div align="center">
-
-<!-- Contribution cards refresh automatically. Commit totals use include_all_commits=true in the stats card above. -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=111827&ring=49b879&fire=f1d76a&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" width="100%" alt="Contribution streak">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=111827&color=e6edf3&line=49b879&point=f1d76a&area=true&hide_border=true" width="100%" alt="Contribution activity graph">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake">
-
-</div>
-
----
 
 <div align="center">
 <sub>Made with pixels, patience, and a little bit of caffeine · <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a></sub>
